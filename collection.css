@@ -1,0 +1,331 @@
+* {padding: 0;
+margin: 0;
+box-sizing: border-box;}
+
+body{display: flex;
+flex-wrap: wrap;
+height: 3000px;}
+
+header{background-color: rgb(240, 240, 240);
+width: 22%;
+height: 100vh;
+position: sticky;
+top:0px;
+}
+
+.author {
+    position: relative;
+    top: 50px;
+    list-style: none;
+    text-align: center;
+    font-size: 24px;
+    font-family: "Poppins", sans-serif;
+    font-weight: 700;
+}
+.author img{    
+    border-radius: 50%;
+    width: 160px;
+    height: 160px;}
+.nav-menu{
+    width: 100%;
+    text-align: center;
+    position: relative;
+    left: 0;
+    padding: 11%;
+    top: 45px;
+   text-decoration: none;
+}
+.nav-link{
+    text-decoration: none;
+    color:rgb(88, 88, 88);
+}
+.nav-menu li{
+    padding: 9px;
+     text-decoration: none;
+    list-style: none;
+    font-size: 18px;
+    font-family: "Poppins", sans-serif;
+    font-weight: 600;
+    color: rgb(88, 88, 88) ;
+   
+}
+
+.nav-link:hover{
+    color: black;
+    text-decoration: underline;
+}
+.newsletter{
+    width: 100%;
+    text-align: center;
+    position: relative;
+    left: 0;
+    padding: 11%;
+    top: 250px;
+    font-family: "Poppins", sans-serif;
+    font-weight: 700;
+}
+.newsletter li{list-style: none;}
+.newsletter input{
+    height: 52px;
+    width: 254px;
+    border-radius: 5px;
+}
+.newsletter input{
+    border: none;
+}
+main{
+display: flex;
+flex-wrap: wrap;
+width: 77%;
+height: 187vh;
+}
+
+main1{
+display: flex;
+flex-wrap: wrap;
+width: 77%;
+height: 187vh;
+}
+
+.mainimg {
+height: 963px;
+overflow: hidden;
+width: 54%;
+}
+.mainimg1 {
+height: 742px;
+overflow: hidden;
+width: 50%;
+}
+
+.mainimg1 img{
+    width: 743px;
+    height: auto;
+    position: relative;
+    top:-80px;
+}
+
+.maintext1{
+width: 46%;
+position: relative;
+left: -0px;
+
+}
+
+.maintext1 span{color: rgb(230, 230, 230);
+font-family: "Poppins", sans-serif;
+font-size: 70px;
+z-index: -1;
+position: absolute;
+top: 210px;
+font-weight: 700;
+}
+
+.mainimg img{
+    width: 743px;
+    height: auto;
+    position: relative;
+    top:-80px;
+}
+
+.maintext{
+width: 46%;
+position: relative;
+left: -47px;
+
+}
+
+.maintext span{color: rgb(230, 230, 230);
+font-family: "Poppins", sans-serif;
+font-size: 70px;
+z-index: -1;
+position: absolute;
+top: 210px;
+font-weight: 700;
+}
+
+.maincontent ul{font-family: "Montserrat", Arial, sans-serif;
+font-size: 24px;
+left: 50px;
+position: relative;
+top: 230px;
+list-style: none;}
+
+.maincontent ul li:first-child{
+    color: rgb(148, 148, 148);
+}
+
+.intr a{color:rgb(184, 154, 91)}
+
+.intr{font-size: 40px;
+    font-family: "Poppins", sans-serif;
+font-weight: 600;}
+
+.descrip{color:rgb(151, 151, 151);
+    font-family: "Montserrat", Arial, sans-serif;
+font-size: 18px;}
+
+.fofis{margin-top: 20px;}
+
+.ass{
+    font-family: "Herr Von Muellerhoff", cursive;
+    font-size: 40px;
+    margin-top: 30px;
+  }
+
+.icons img{height: 30px;
+width: 30px;}
+
+.icons{ display: flex;
+justify-content: space-around;
+width: 200px;
+height: 50px;
+position: relative;
+top: 250px;
+left: 50px;}
+
+.main-gallery li {display: inline-block;}
+
+.main-gallery img{height: 200px;
+width: 250px;
+}
+
+.main-gallery{
+height: 200px;
+width: 100%;
+padding-left: 7.5%;
+margin-bottom: 50px;
+}
+
+.main-gallery h3{width: 100%;
+text-align: center;
+margin-bottom: 50px;
+margin-top: 100px;
+font-family: "Poppins", sans-serif;
+font-size: 18px;
+color: rgb(49, 49, 49);
+}
+
+.footertitle{
+    font-family: "Poppins", sans-serif;
+    font-size: 18px;
+    font-weight: 500;
+    color: white;
+}
+
+.footer{width: 100%;
+background-color: rgb(29, 29, 29);
+height: 50vh;
+color: white;
+margin-top: 200px;
+display: flex;
+justify-content: space-around;}
+
+.footerc{width: 100%;
+background-color: rgb(29, 29, 29);
+height: 50vh;
+color: white;
+margin-top: 0px;
+display: flex;
+justify-content: space-around;
+margin-top: 0px;
+z-index: -1;}
+
+.footer ul li{padding: 10px;
+    font-family: "Montserrat", Arial, sans-serif;
+color: rgb(165, 165, 165);}
+
+.footerc ul li{padding: 10px;
+    font-family: "Montserrat", Arial, sans-serif;
+color: rgb(165, 165, 165);}
+.mini-gallery{
+    width: 300px;
+    height: 200px;
+    display: flex;
+    flex-wrap: wrap;
+}
+
+.mini-gallery img{
+    height: 100px;
+    width: 100px;
+}
+
+ul{list-style: none;}
+
+hr{width: 300px;
+color: rgb(165, 165, 165);}
+
+.num1{padding-left: 120px;}
+.num2{padding-left: 140px;}
+.num3{padding-left: 115px;}
+.num4{padding-left: 146px;}
+.num5{padding-left: 172px;}
+
+.location img{float: left;
+height: 30px;
+width: 30px;}
+.phone img{float: left;
+height: 30px;
+width: 30px;}
+.mail img{float: left;
+height: 30px;
+width: 30px;
+margin-right: 50px;}
+
+.mainfooter{display: flex;
+margin-top: 80px;}
+
+
+.collectionmain{background-color: #ccb78f;
+height: 220px;
+width: 78%;
+padding: 0px;
+position: relative;
+top: 0px;
+font-size: 20px;
+margin: 0px;}
+
+.collectionmain p {height: 100px;
+text-decoration: underline;
+padding-top: 70px;}
+
+.mycollection{padding-left: 350px;
+font-size: 50px;
+text-decoration: none;
+ font-family: "Poppins", sans-serif;}
+
+.hometitle{font-size: 20px;
+font-family: "Montserrat", Arial, sans-serif;
+text-decoration: underline;
+padding-left: 350px;
+text-decoration: none;
+color: rgb(71, 71, 71);
+padding-right: 10px ;
+}
+
+.hometitle1{font-size: 20px;
+font-family: "Montserrat", Arial, sans-serif;
+text-decoration: underline;}
+
+.maincollectiongallery{border: 1px solid;
+width: 78%;
+height: 110vh;
+position: relative;
+left:22%;
+top: -700px;
+display: flex;
+flex-wrap: wrap;
+justify-content: space-around;
+align-items: center;}
+
+.imgs1{overflow: hidden;
+height: 250px;
+width: 460px;
+display: flex;
+justify-content: center;
+align-items: center;}
+
+.imgs1 img{height: 500px;
+width: 650px;}
+
+
